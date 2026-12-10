@@ -41,7 +41,7 @@ void llm_init(void)
         exit(EXIT_FAILURE);
     }
 
-    char *auth = malloc(strlen(comConfig.aliyun_apikey) +
+    char *auth = malloc(strlen(comConfig.deepseek_apikey) +
         sizeof("Authorization: Bearer ")
     );
     sprintf(auth, "Authorization: Bearer %s"
